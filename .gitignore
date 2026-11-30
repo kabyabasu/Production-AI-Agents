@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 01-consistent-media-generation-on-serverless-gpus/code/.env
+.DS_Store
