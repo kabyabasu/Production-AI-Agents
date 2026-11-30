@@ -22,12 +22,11 @@ prompts for the Endpoint URL and token.
   mistake (console defaulted to it instead of L40S) and went to **Error** status:
   `torch.AcceleratorError: CUDA error: no kernel image is available for execution on the
   device` — the Sana container's PyTorch/CUDA build doesn't support B300 yet.
-- **Next step:** delete that Endpoint, recreate via the
-  [Sana template](https://console.nebius.com/serverless/endpoint/create?template=sana),
-  explicitly picking **L40S** this time. Once it's `Running`, get its endpoint URL,
-  paste it into the notebook's connect cell (or `.env`), and set
-  `ENDPOINT_GPU = "L40S"` / `PRICE_PER_HOUR = 0.75` in the notebook (currently set to
-  `"B300"` / `4.50` from the failed attempt — revert these once back on L40S).
+- Second attempt: no L40S was available in the `us-central1` listing (only B200, H200,
+  RTX PRO 6000), so switched to **NVIDIA H200 NVLink**, preemptible, **$0.79/hour**
+  compute (region `us-central1`). Notebook's `ENDPOINT_GPU`/`PRICE_PER_HOUR` are set to
+  `"H200"` / `0.79` to match. Not yet confirmed this Endpoint reaches `Running` and
+  responds to `/v1/models` — check that before trusting these numbers.
 - Not yet run: the 10-asset generation cell, the cost-math cell, or the answers cell.
 - Homework questions to answer once a run completes:
   [homework.md](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/homework.md).
