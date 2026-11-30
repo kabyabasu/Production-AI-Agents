@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": 60.0,
+  "ready_wait_s": 0.38729716700618155,
+  "load_s": null,
+  "latency_s": [
+    5.3676,
+    1.7214,
+    1.7555,
+    1.8316,
+    1.7609,
+    1.6507,
+    1.9248,
+    1.8257,
+    1.6451,
+    1.7505
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompts": [
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a dark Western business suit and tie. Vercos points at a tablet, explaining his plan to the leader, with the Statue of Liberty towering over New York Harbor in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a dark Western business suit and tie. Vercos hands the leader a basket of boar meat and a jug of herbal brew, with the Statue of Liberty towering over New York Harbor in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a dark Zhongshan-style suit. Vercos points at a holographic map, explaining his plan to the leader, with the Great Wall of China winding over green mountains in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a dark Zhongshan-style suit. Vercos hands the leader a basket of boar meat and carved wooden tools, with the Great Wall of China winding over green mountains in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a cream Nehru jacket over a white kurta. Vercos points at a tablet, explaining his plan to the leader, with the Taj Mahal's white marble domes in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a cream Nehru jacket over a white kurta. Vercos hands the leader a basket of boar meat and woven textiles, with the Taj Mahal's white marble domes in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a dark Western business suit and tie. Vercos points at a laptop map, explaining his plan to the leader, with the Sydney Opera House and Harbour Bridge in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a dark Western business suit and tie. Vercos hands the leader a crate of boar meat and wool blankets, with the Sydney Opera House and Harbour Bridge in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a dark Western business suit and tie. Vercos points at a glowing tablet, explaining his plan to the leader, with Mount Fuji and the Tokyo Tower in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands.",
+      "Comic panel, two men standing together: Vercos, a stocky ancient Gaulish warrior with a braided red beard and a fur tunic, holding a boar-emblem shield, and a modern national leader (fictional, not a real person) in a dark Western business suit and tie. Vercos hands the leader a lacquered box of boar meat and woven baskets, with Mount Fuji and the Tokyo Tower in the background. Bold flat-color comic-panel illustration, thick ink outlines, no text, no real people, no logos, no brands."
+    ],
+    "idea": "Vercos the Gaul, out of time, visits 5 modern nations: why fight the empire, and what the village trades back"
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "H200"
+  },
+  "assets": [
+    {
+      "file": "asset-000-usa-a.png",
+      "bytes": 362818,
+      "sha256": "23e17f96153bef70eb5290d662a183fa467e557a039706e090d9ce2e3e13e6b2"
+    },
+    {
+      "file": "asset-001-usa-b.png",
+      "bytes": 330399,
+      "sha256": "18a540e10147b5100e1a56c4b15979d03431a16c14608884e60a7c1a9ad84210"
+    },
+    {
+      "file": "asset-002-china-a.png",
+      "bytes": 414459,
+      "sha256": "03e3ad0e7c007455f822b5672a1cb158c2cae8258e89f440340fddd9f3b6b4d8"
+    },
+    {
+      "file": "asset-003-china-b.png",
+      "bytes": 392104,
+      "sha256": "ada157a7b0f03f44bf64e7705d2db8c3621bab3e285a0b28debe5426c4f6aa46"
+    },
+    {
+      "file": "asset-004-india-a.png",
+      "bytes": 362306,
+      "sha256": "d8a6ed167374f1052b0cda78939a1c9897eaf8c2f4a49e3375437c54dea2009e"
+    },
+    {
+      "file": "asset-005-india-b.png",
+      "bytes": 357988,
+      "sha256": "ec78c2652adf3d12952adcb186d2c512f43e2597eadf04af188e66db0eab91d0"
+    },
+    {
+      "file": "asset-006-australia-a.png",
+      "bytes": 376629,
+      "sha256": "c2f1a422db347f98d46dcbfebac204b956fed0859231a5a5ed08ba995d5dfc8e"
+    },
+    {
+      "file": "asset-007-australia-b.png",
+      "bytes": 333845,
+      "sha256": "1b03174ac5ae261e634bb8b883124b81e2312ef0ef15c461f54d3745859dcec9"
+    },
+    {
+      "file": "asset-008-japan-a.png",
+      "bytes": 361882,
+      "sha256": "0577fb9b5a03102319afe0eb15afc9ee694e945dc5b567217659d5443e9d0566"
+    },
+    {
+      "file": "asset-009-japan-b.png",
+      "bytes": 366660,
+      "sha256": "2b735fa65ecbe30197abe96c0ef71e4b8d72010a2069372b739a21768d28bed1"
+    }
+  ],
+  "status": "completed"
+}
